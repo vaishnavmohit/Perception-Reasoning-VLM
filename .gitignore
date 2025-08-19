@@ -1,0 +1,61 @@
+# Byte-compiled files
+*.pyc
+*.pyo
+__pycache__/*
+*/__pycache__/*
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+*.~undo-tree~
+
+# Environment files
+.env
+env/.env
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE-specific settings
+.vscode/
+.idea/
+*.iml
+
+# Python egg files
+*.egg
+*.egg-info/
+.eggs/
+
+# Coverage reports
+.coverage
+*.cover
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.coveragerc
+
+# Build and distribution
+build/
+dist/
+*.egg-info/
+pip-wheel-metadata/
+
+# Virtual environments
+venv/
+
+# macOS
+.DS_Store
+
+# Results and large files
+results/
+*.xlsx
+*.h5
+*.ckpt
+
+# Temporary files and caches
+tmp/
+*.cache

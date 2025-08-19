@@ -1,0 +1,16 @@
+model:
+  module: "models_eval_descrip.vc_single_eval_descrip"  # Path to the model script
+  function: "test_visual_concepts"  # Function name to execute
+  parameters:  # Parameters for the function
+    dataset: "bongard_openworld"
+    image_path: "$HOME/dataset/Bongard_openworld/"
+    json_path: "$HOME/code/NS-Reasoner/data/Bongard_openworld/rearranged_bongard.json"
+    output_base_dir: "$HOME/output_eval_descrip/bongard_ow_single_gpt_comp_eval_gpt"
+    num_samples: 500 # Number of samples to process
+    m: 6  # Number of positive samples
+    n: 6  # Number of negative samples
+    model: "gpt-4o-2024-08-06"  # Model to use
+    temperature: 0  # OpenAI model parameter
+    max_tokens: 3000  # OpenAI model parameter
+    num_ctx:  # context window
+    component_dir: "$HOME/output/Bongard_OpenWorld_single_test" # path where components exists

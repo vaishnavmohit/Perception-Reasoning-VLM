@@ -1,0 +1,10 @@
+model:
+  module: "models_natural.vc_single_wino"  # Path to the model script
+  function: "run_winoground_evaluation"  # Function name to execute
+  parameters:  # Parameters for the function
+    base_dir: '$HOME/output_winoground/gpt_activity'
+    output_excel_path: 'scores_winoground.xlsx'
+    resume: True  
+    model: "gpt-4o-2024-08-06"  # Model to use
+    temperature: 0.  # OpenAI model parameter
+    max_tokens: 3000  # OpenAI model parameter

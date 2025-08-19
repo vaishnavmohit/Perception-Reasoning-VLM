@@ -1,0 +1,14 @@
+model:
+  module: "models_natural.vc_multi_test"  # Path to the model script
+  function: "test_visual_concepts"  # Function name to execute
+  parameters:  # Parameters for the function
+    dataset: "bongard_hoi"
+    image_path: "$HOME/dataset/hake/"
+    json_path: "$HOME/code/NS-Reasoner/data/Bongard_HOI/bongard_hoi_test_seen_obj_seen_act.json"
+    output_base_dir: "$HOME/output_bongard_hoi/sosa/multi_test_gemini_2_flash_exp"
+    num_samples: 100  # Number of samples to process
+    m: 6  # Number of positive samples
+    n: 6  # Number of negative samples
+    model: "gemini-2.0-flash-exp"  # Model to use
+    temperature: 0  # OpenAI model parameter
+    max_tokens: 3000  # OpenAI model parameter

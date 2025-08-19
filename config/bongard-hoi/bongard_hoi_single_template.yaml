@@ -1,0 +1,14 @@
+model:
+  module: "models_natural.vc_single"
+  function: "test_visual_concepts"
+  parameters:
+    dataset: "bongard_hoi"
+    image_path: "$HOME/dataset/hake/"
+    json_path: "TEMPLATE_WILL_BE_REPLACED"
+    output_base_dir: "TEMPLATE_WILL_BE_REPLACED"
+    num_samples: 100
+    m: 6
+    n: 6
+    model: "TEMPLATE_WILL_BE_REPLACED"
+    temperature: 0
+    max_tokens: 3000
